@@ -1,0 +1,443 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "file_type": "pdf",
+      "page_count": 4,
+      "chunk_count": 13,
+      "total_tokens": 1235,
+      "uploaded_at": "2026-12-20T05:02:12.491096+00:00",
+      "is_sample": true
+    },
+    {
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "file_type": "pdf",
+      "page_count": 4,
+      "chunk_count": 11,
+      "total_tokens": 1118,
+      "uploaded_at": "2026-12-20T05:02:12.506096+00:00",
+      "is_sample": true
+    },
+    {
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "file_type": "pdf",
+      "page_count": 4,
+      "chunk_count": 13,
+      "total_tokens": 1280,
+      "uploaded_at": "2026-12-20T05:02:12.517096+00:00",
+      "is_sample": true
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "doc-7805ed4683f0-p1-c0",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Regulatory Mandate and Customer Due Diligence (CDD)",
+      "text": "Anti-Money Laundering (AML) & e-KYC Compliance Policy 2025 Document ID: COMP-AML-2025 | Owner: Financial Crime Compliance & MLRO | Aligned with POJK No. 8/2023 1. Regulatory Mandate and Customer Due Diligence (CDD) PT Bank Nusantara Digital Tbk enforces a zero-tolerance stance against money laundering, terrorist financing, and proliferation financing in strict compliance with OJK Regulation POJK No. 8/2023 (APU-PPT and PPPSPM), Law No. 8/2010, and the FATF 40 Recommendations.",
+      "token_count": 90,
+      "char_start": 0,
+      "char_end": 480
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p1-c1",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Regulatory Mandate and Customer Due Diligence (CDD)",
+      "text": "8/2023 (APU-PPT and PPPSPM), Law No. 8/2010, and the FATF 40 Recommendations. Digital e-KYC Onboarding: Every new retail account opened through NusaPay requires electronic identity verification against the Ministry of Home Affairs (Dukcapil) population registry combined with passive biometric liveness detection achieving a minimum facial similarity score of 98.5%. Applications scoring between 95.0% and 98.4% are routed to manual video-KYC review.",
+      "token_count": 79,
+      "char_start": 403,
+      "char_end": 853
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p1-c2",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Regulatory Mandate and Customer Due Diligence (CDD)",
+      "text": "Applications scoring between 95.0% and 98.4% are routed to manual video-KYC review. Risk-Based Periodic KYC Refresh: Customers are classified at onboarding into Low, Medium, or High financial crime risk tiers based on occupation, geography, product complexity, and transaction profile. Mandatory KYC data refresh cycles are strictly enforced: every 1 year for High-Risk customers, every 3 years for Medium-Risk customers, and every 5 years for Low-Risk customers.",
+      "token_count": 86,
+      "char_start": 770,
+      "char_end": 1233
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p2-c0",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Enhanced Due Diligence (EDD) and PEP Governance",
+      "text": "2. Enhanced Due Diligence (EDD) and PEP Governance Enhanced Due Diligence (EDD) is mandatory prior to account activation for any customer meeting one or more high-risk triggers: (1) Politically Exposed Persons (PEPs), including domestic and foreign senior government officials, state-owned enterprise executives, and their immediate family members or close associates; (2) non-resident high-net-worth individuals; (3) complex multi-layered corporate or shell-company ownership structures; and (4) entities domiciled in FATF grey-list or black-list jurisdictions.",
+      "token_count": 94,
+      "char_start": 0,
+      "char_end": 562
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p2-c1",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Enhanced Due Diligence (EDD) and PEP Governance",
+      "text": "Enhanced Due Diligence (EDD) is mandatory prior to account activation for any customer meeting one or more high-risk triggers: (1) Politically Exposed Persons (PEPs), including domestic and foreign senior government officials, state-owned enterprise executives, and their immediate family members or close associates; (2) non-resident high-net-worth individuals; (3) complex multi-layered corporate or shell-company ownership structures; and (4) entities domiciled in FATF grey-list or black-list jurisdictions. PEP Approval & Source of Wealth: Onboarding or continuing a relationship with a PEP requires written approval from Senior Management (Director of Compliance or delegated Executive Committee) together with documented verification of both Source of Wealth (SoW) and Source of Funds (SoF).",
+      "token_count": 138,
+      "char_start": 51,
+      "char_end": 849
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p2-c2",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Enhanced Due Diligence (EDD) and PEP Governance",
+      "text": "PEP Approval & Source of Wealth: Onboarding or continuing a relationship with a PEP requires written approval from Senior Management (Director of Compliance or delegated Executive Committee) together with documented verification of both Source of Wealth (SoW) and Source of Funds (SoF). Beneficial Ownership (BO) Transparency: For all corporate and institutional accounts, the bank must identify and verify Ultimate Beneficial Owners (UBOs) \u2014 defined as any natural person who ultimately owns or controls 25.0% or more of shares or voting rights, or who exercises effective control over the legal entity.",
+      "token_count": 117,
+      "char_start": 563,
+      "char_end": 1167
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p2-c3",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Enhanced Due Diligence (EDD) and PEP Governance",
+      "text": "Beneficial Ownership (BO) Transparency: For all corporate and institutional accounts, the bank must identify and verify Ultimate Beneficial Owners (UBOs) \u2014 defined as any natural person who ultimately owns or controls 25.0% or more of shares or voting rights, or who exercises effective control over the legal entity. Accounts with unverified UBOs must be blocked from transacting.",
+      "token_count": 74,
+      "char_start": 850,
+      "char_end": 1231
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p3-c0",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Transaction Monitoring and PPATK Regulatory Reporting",
+      "text": "3. Transaction Monitoring and PPATK Regulatory Reporting Cash Transaction Reports (CTR / LTKT): Any single cash transaction or cumulative cash deposit/withdrawal totaling Rp 500,000,000 or more (or foreign currency equivalent) within 1 business day triggers a mandatory LTKT report. The Compliance Operations team must submit LTKT filings to PPATK (Indonesia's Financial Transaction Reports and Analysis Center) within 14 working days of the transaction date.",
+      "token_count": 83,
+      "char_start": 0,
+      "char_end": 459
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p3-c1",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Transaction Monitoring and PPATK Regulatory Reporting",
+      "text": "The Compliance Operations team must submit LTKT filings to PPATK (Indonesia's Financial Transaction Reports and Analysis Center) within 14 working days of the transaction date. Suspicious Transaction Reports (STR / LTKM): Frontline staff or automated Transaction Monitoring System (TMS) analysts must escalate any suspicious activity alert internally to the Money Laundering Reporting Officer (MLRO) within 24 hours of detection. Once the MLRO confirms reasonable suspicion, the official LTKM report must be filed with PPATK no later than 3 working days after determination.",
+      "token_count": 107,
+      "char_start": 283,
+      "char_end": 857
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p3-c2",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Transaction Monitoring and PPATK Regulatory Reporting",
+      "text": "Once the MLRO confirms reasonable suspicion, the official LTKM report must be filed with PPATK no later than 3 working days after determination. Monitoring Red Flag Typology Automated Alert Threshold / Trigger Structuring / Smurfing Multiple cash deposits Rp 400M-499M within 48 hours to evade Rp 500M CTR Rapid Pass-Through Velocity Monthly outbound transfers exceeding 5x declared monthly income within 72h Dormant Account Spike Previously inactive account (>6 months) receiving sudden inflow > Rp 250M High-Risk Corridor Wire Unexplained cross-border transfer to/from FATF high-risk jurisdiction",
+      "token_count": 110,
+      "char_start": 713,
+      "char_end": 1311
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p4-c0",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 4,
+      "section_title": "4. Sanctions Screening, Tipping-Off Ban, and Record Retention",
+      "text": "4. Sanctions Screening, Tipping-Off Ban, and Record Retention Sanctions Screening: All customers, beneficial owners, and international wire counterparties are screened in real time against OFAC (US Treasury), United Nations Security Council (UNSC), European Union (EU), and domestic Indonesian DTTOT (terrorist list) and PPSPM watchlists. Confirmed matches result in immediate asset freezing and mandatory notification to PPATK and OJK without prior notice to the customer.",
+      "token_count": 83,
+      "char_start": 0,
+      "char_end": 473
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p4-c1",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 4,
+      "section_title": "4. Sanctions Screening, Tipping-Off Ban, and Record Retention",
+      "text": "Confirmed matches result in immediate asset freezing and mandatory notification to PPATK and OJK without prior notice to the customer. Strict Prohibition on Tipping-Off: Employees, officers, and third-party contractors are strictly prohibited by law from disclosing ('tipping off') to a customer or any unauthorized party that an internal AML investigation or LTKM/STR filing is underway. Violation of the anti-tipping-off rule constitutes gross misconduct leading to immediate termination and potential criminal liability.",
+      "token_count": 92,
+      "char_start": 339,
+      "char_end": 862
+    },
+    {
+      "chunk_id": "doc-7805ed4683f0-p4-c2",
+      "doc_id": "doc-7805ed4683f0",
+      "filename": "AML_KYC_Compliance_Policy_2025.pdf",
+      "page_number": 4,
+      "section_title": "4. Sanctions Screening, Tipping-Off Ban, and Record Retention",
+      "text": "Violation of the anti-tipping-off rule constitutes gross misconduct leading to immediate termination and potential criminal liability. Record Retention Mandate: All customer identification documents, e-KYC biometric logs, beneficial ownership records, transaction histories, and STR investigation case files must be securely archived in immutable audit storage for a minimum of 5 years after the termination of the customer relationship or completion of an occasional transaction.",
+      "token_count": 82,
+      "char_start": 728,
+      "char_end": 1208
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p1-c0",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Executive Summary and Profitability",
+      "text": "PT Bank Nusantara Digital Tbk \u2014 Annual Report FY2025 Document ID: FIN-AR-2025 | Audited Consolidated Financial Highlights | Published February 2026 1. Executive Summary and Profitability In fiscal year 2025 (FY2025), PT Bank Nusantara Digital Tbk delivered resilient double-digit earnings growth despite tighter global liquidity. Consolidated Net Profit reached Rp 18.42 trillion, representing a 14.6% year-on-year (YoY) increase compared to Rp 16.07 trillion in FY2024. Net Interest Income (NII) expanded 11.2% YoY to Rp 44.80 trillion, supported by disciplined loan repricing and strong low-cost deposit inflows.",
+      "token_count": 112,
+      "char_start": 0,
+      "char_end": 614
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p1-c1",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Executive Summary and Profitability",
+      "text": "Net Interest Income (NII) expanded 11.2% YoY to Rp 44.80 trillion, supported by disciplined loan repricing and strong low-cost deposit inflows. Non-interest Fee-Based Income rose 16.8% YoY to Rp 11.25 trillion, driven primarily by NusaPay digital payment commissions, trade finance, and wealth management advisory fees. Net Interest Margin (NIM) stood at 5.42%, improving 12 basis points from 5.30% in FY2024. Operational efficiency strengthened as the Cost-to-Income Ratio (CIR) improved to 41.8% from 43.9% a year earlier.",
+      "token_count": 99,
+      "char_start": 471,
+      "char_end": 995
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p1-c2",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 1,
+      "section_title": "1. Executive Summary and Profitability",
+      "text": "Operational efficiency strengthened as the Cost-to-Income Ratio (CIR) improved to 41.8% from 43.9% a year earlier. Key Financial Metric FY2024 FY2025 YoY Change Net Profit (Rp Trillion) 16.07 18.42 +14.6% Net Interest Income (Rp Trillion) 40.29 44.80 +11.2% Fee-Based Income (Rp Trillion) 9.63 11.25 +16.8% Net Interest Margin (NIM) 5.30% 5.42% +12 bps Cost-to-Income Ratio (CIR) 43.9% 41.8% -210 bps Return on Equity (ROE) 18.4% 19.6% +120 bps Return on Assets (ROA) 2.98% 3.15% +17 bps",
+      "token_count": 99,
+      "char_start": 881,
+      "char_end": 1368
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p2-c0",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Balance Sheet, Asset Quality, and Capital Adequacy",
+      "text": "2. Balance Sheet, Asset Quality, and Capital Adequacy Total Consolidated Assets grew 11.8% YoY to Rp 612.5 trillion as of 31 December 2025. Gross Loans expanded 12.4% YoY to Rp 418.2 trillion, outperforming the Indonesian banking industry average of 9.8%. Third-Party Funds (DPK) reached Rp 482.0 trillion (+10.5% YoY), anchored by Current Account and Savings Account (CASA) balances of Rp 329.7 trillion, yielding an industry-leading CASA ratio of 68.4%. Asset quality remained prudent across all segments. Non-Performing Loan (NPL) Gross ratio improved to 2.15% in FY2025 from 2.34% in FY2024, while NPL Net declined to 0.78%.",
+      "token_count": 125,
+      "char_start": 0,
+      "char_end": 628
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p2-c1",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Balance Sheet, Asset Quality, and Capital Adequacy",
+      "text": "Non-Performing Loan (NPL) Gross ratio improved to 2.15% in FY2025 from 2.34% in FY2024, while NPL Net declined to 0.78%. Loan Loss Coverage (LLC) stood at a conservative 245.0% of gross NPLs, providing an ample buffer against macroeconomic volatility. Capital buffers remained exceptionally strong. Capital Adequacy Ratio (CAR / KPMM) stood at 22.84%, with Tier-1 Common Equity (CET1) at 21.40%, significantly exceeding the OJK minimum regulatory requirement of 14.0% including capital conservation and systemic buffers. Loan-to-Deposit Ratio (LDR) was maintained at a healthy 86.8%.",
+      "token_count": 109,
+      "char_start": 508,
+      "char_end": 1091
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p2-c2",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 2,
+      "section_title": "2. Balance Sheet, Asset Quality, and Capital Adequacy",
+      "text": "Loan-to-Deposit Ratio (LDR) was maintained at a healthy 86.8%. Prudential Indicator FY2025 Actual Regulatory Minimum / Benchmark Total Assets Rp 612.5 trillion N/A Gross Loans Rp 418.2 trillion +12.4% YoY NPL Gross Ratio 2.15% Max 5.00% (OJK threshold) NPL Net Ratio 0.78% Internal cap 1.25% Loan Loss Coverage (LLC) 245.0% Min 150.0% internal policy Capital Adequacy Ratio (CAR) 22.84% Min 14.00% (OJK) CASA Ratio 68.4% Target >= 65.0% Loan-to-Deposit Ratio (LDR) 86.8% 78% - 92% BI corridor",
+      "token_count": 100,
+      "char_start": 1029,
+      "char_end": 1521
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p3-c0",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Loan Portfolio Breakdown and Digital Banking Performance",
+      "text": "3. Loan Portfolio Breakdown and Digital Banking Performance The bank maintained a balanced credit mix across three core lending pillars. Corporate Banking represented 42.0% of gross loans at Rp 175.6 trillion (+11.5% YoY), focusing on telecommunications, renewable energy, and downstream manufacturing. SME and Commercial Banking accounted for 31.0% at Rp 129.6 trillion (+14.2% YoY), while Consumer and Retail Banking contributed 27.0% at Rp 113.0 trillion (+11.9% YoY), led by residential mortgages (KPR) and payroll-backed personal loans. Digital transformation accelerated customer engagement and fee generation.",
+      "token_count": 109,
+      "char_start": 0,
+      "char_end": 616
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p3-c1",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Loan Portfolio Breakdown and Digital Banking Performance",
+      "text": "Digital transformation accelerated customer engagement and fee generation. The flagship mobile super-app, NusaPay, reached 16.8 million active monthly users in FY2025, up 28.0% YoY. Total digital transaction volume surged to 2.45 billion transactions with a cumulative transaction value of Rp 1,840 trillion. Currently, 94.2% of all retail customer transactions are executed via digital channels rather than physical branches.",
+      "token_count": 75,
+      "char_start": 542,
+      "char_end": 968
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p3-c2",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 3,
+      "section_title": "3. Loan Portfolio Breakdown and Digital Banking Performance",
+      "text": "Currently, 94.2% of all retail customer transactions are executed via digital channels rather than physical branches. AI-driven credit scoring deployed in Q2 2025 reduced average retail loan approval time from 48 hours to 12 minutes for pre-qualified payroll customers, while decreasing first-payment default (FPD) rates by 22 basis points across digital unsecured portfolios.",
+      "token_count": 69,
+      "char_start": 851,
+      "char_end": 1227
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p4-c0",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 4,
+      "section_title": "4. FY2026 Strategic Guidance and AI Investment Roadmap",
+      "text": "4. FY2026 Strategic Guidance and AI Investment Roadmap For fiscal year 2026, management provides the following official financial guidance: Gross Loan growth is projected between 10.0% and 12.0%, Net Interest Margin (NIM) is guided in the range of 5.20% to 5.45%, NPL Gross ratio is targeted to remain strictly below 2.25%, and Cost-to-Income Ratio (CIR) is targeted to drop below 41.0%. To sustain operational leverage, the Board approved an IT and AI Capital Expenditure (CapEx) budget of Rp 2.1 trillion for FY2026.",
+      "token_count": 107,
+      "char_start": 0,
+      "char_end": 518
+    },
+    {
+      "chunk_id": "doc-040de9790df9-p4-c1",
+      "doc_id": "doc-040de9790df9",
+      "filename": "Bank_Nusantara_Annual_Report_2025.pdf",
+      "page_number": 4,
+      "section_title": "4. FY2026 Strategic Guidance and AI Investment Roadmap",
+      "text": "To sustain operational leverage, the Board approved an IT and AI Capital Expenditure (CapEx) budget of Rp 2.1 trillion for FY2026. Key strategic initiatives include enterprise Retrieval-Augmented Generation (RAG) for compliance and credit underwriting automation, real-time graph neural network fraud detection, and cloud-native core banking modernization. Under the Sustainable Finance Action Plan, Bank Nusantara targets expanding its Green and ESG-linked financing portfolio from Rp 64.2 trillion in FY2025 to Rp 85.0 trillion by the end of FY2026, prioritizing solar power plants, electric vehicle supply chains, and green-certified buildings.",
+      "token_count": 114,
+      "char_start": 388,
+      "char_end": 1035
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p1-c0",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 1,
+      "section_title": "1. Purpose, Governance, and Retail Borrower Eligibility",
+      "text": "Credit Risk Underwriting Standard Operating Procedure (SOP v3.2) Document ID: RISK-SOP-032 | Owner: Enterprise Credit Risk Division | Effective: 1 January 2025 1. Purpose, Governance, and Retail Borrower Eligibility This Standard Operating Procedure (SOP v3.2) defines mandatory credit underwriting standards, affordability ratios, collateral valuation rules, and approval authorities across PT Bank Nusantara Digital Tbk. Compliance is binding on all Relationship Managers, Credit Analysts, and Approving Officers.",
+      "token_count": 86,
+      "char_start": 0,
+      "char_end": 515
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p1-c1",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 1,
+      "section_title": "1. Purpose, Governance, and Retail Borrower Eligibility",
+      "text": "Compliance is binding on all Relationship Managers, Credit Analysts, and Approving Officers. For Retail Unsecured Personal Loans (KTA), applicants must satisfy all baseline eligibility criteria: (1) Indonesian citizen aged between 21 and 55 years at final loan maturity; (2) minimum verified monthly net income of Rp 5,000,000 for Tier-1 metropolitan cities (Jabodetabek, Surabaya, Bandung, Medan) or Rp 3,500,000 for non-Tier-1 regions; (3) minimum 12 months continuous permanent employment with the current employer.",
+      "token_count": 94,
+      "char_start": 423,
+      "char_end": 941
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p1-c2",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 1,
+      "section_title": "1. Purpose, Governance, and Retail Borrower Eligibility",
+      "text": "For Retail Unsecured Personal Loans (KTA), applicants must satisfy all baseline eligibility criteria: (1) Indonesian citizen aged between 21 and 55 years at final loan maturity; (2) minimum verified monthly net income of Rp 5,000,000 for Tier-1 metropolitan cities (Jabodetabek, Surabaya, Bandung, Medan) or Rp 3,500,000 for non-Tier-1 regions; (3) minimum 12 months continuous permanent employment with the current employer. Credit Bureau & Scoring Gate: All applicants must pass an automated SLIK OJK credit bureau check showing Collectibility 1 (Kol 1 / Current) across all active facilities, with zero debt restructuring or write-off history within the past 24 months.",
+      "token_count": 129,
+      "char_start": 516,
+      "char_end": 1188
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p1-c3",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 1,
+      "section_title": "1. Purpose, Governance, and Retail Borrower Eligibility",
+      "text": "Credit Bureau & Scoring Gate: All applicants must pass an automated SLIK OJK credit bureau check showing Collectibility 1 (Kol 1 / Current) across all active facilities, with zero debt restructuring or write-off history within the past 24 months. Applicants must achieve a minimum internal credit application score of 640 out of 850 to qualify for standard straight-through underwriting.",
+      "token_count": 77,
+      "char_start": 942,
+      "char_end": 1329
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p2-c0",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 2,
+      "section_title": "2. Debt Service Ratio (DSR), LTV Limits, and Collateral Rules",
+      "text": "2. Debt Service Ratio (DSR), LTV Limits, and Collateral Rules Maximum Debt Service Ratio (DSR) \u2014 defined as total monthly debt installments (including the proposed facility) divided by verified monthly net income \u2014 is capped at 40.0% for standard retail borrowers. For Priority Banking customers maintaining Assets Under Management (AUM) of at least Rp 500 million for the past 6 consecutive months, the maximum allowable DSR may be extended up to 50.0%.",
+      "token_count": 94,
+      "char_start": 0,
+      "char_end": 454
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p2-c1",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 2,
+      "section_title": "2. Debt Service Ratio (DSR), LTV Limits, and Collateral Rules",
+      "text": "For Priority Banking customers maintaining Assets Under Management (AUM) of at least Rp 500 million for the past 6 consecutive months, the maximum allowable DSR may be extended up to 50.0%. Loan-to-Value (LTV) limits for secured Mortgage (KPR) facilities follow prudent tiering: maximum LTV is 85.0% for a borrower's first residential property, 75.0% for a second residential property, and 65.0% for commercial shophouses (ruko) or investment apartments. All mortgage collateral must carry valid SHM or SHGB land certificates with at least 5 years remaining beyond loan maturity.",
+      "token_count": 113,
+      "char_start": 265,
+      "char_end": 844
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p2-c2",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 2,
+      "section_title": "2. Debt Service Ratio (DSR), LTV Limits, and Collateral Rules",
+      "text": "All mortgage collateral must carry valid SHM or SHGB land certificates with at least 5 years remaining beyond loan maturity. Collateral Valuation & SME Cash-Flow Requirements: Properties valued up to Rp 2.5 billion may be appraised by certified internal bank appraisers. Any collateral exceeding Rp 2.5 billion requires an independent appraisal from an OJK-registered KJPP (Kantor Jasa Penilai Publik). For SME and Commercial working capital loans, borrowers must provide at least 2 years of audited or bank-verified financial statements and demonstrate a minimum Debt Service Coverage Ratio (DSCR) of 1.25x.",
+      "token_count": 117,
+      "char_start": 720,
+      "char_end": 1328
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p3-c0",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 3,
+      "section_title": "3. Credit Approval Authority Matrix and SLA",
+      "text": "3. Credit Approval Authority Matrix and SLA All credit facilities must adhere to the tiered Delegation of Authority (DoA) matrix below. A mandatory four-eyes principle (dual sign-off between Business Unit and Independent Risk Officer) applies to every credit facility exceeding Rp 250 million. Approval Tier Facility Limit (Rp) Required Sign-Off Standard SLA Tier 1 \u2014 Branch Credit Officer Up to Rp 500 million Branch Mgr + Risk Analyst 2 business days Tier 2 \u2014 Regional Credit Manager > Rp 500M to Rp 2.5 billion Regional Head + Reg.",
+      "token_count": 114,
+      "char_start": 0,
+      "char_end": 534
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p3-c1",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 3,
+      "section_title": "3. Credit Approval Authority Matrix and SLA",
+      "text": "Approval Tier Facility Limit (Rp) Required Sign-Off Standard SLA Tier 1 \u2014 Branch Credit Officer Up to Rp 500 million Branch Mgr + Risk Analyst 2 business days Tier 2 \u2014 Regional Credit Manager > Rp 500M to Rp 2.5 billion Regional Head + Reg. Risk 4 business days Tier 3 \u2014 Head of Credit Division > Rp 2.5B to Rp 10 billion Division Head + Chief Risk 7 business days Tier 4 \u2014 Executive Credit Committee Above Rp 10 billion Min 3 Directors (incl. CRO) 12 business days Turnaround Service Level Agreements (SLA) start once a complete loan application dossier passes document verification.",
+      "token_count": 135,
+      "char_start": 294,
+      "char_end": 878
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p3-c2",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 3,
+      "section_title": "3. Credit Approval Authority Matrix and SLA",
+      "text": "CRO) 12 business days Turnaround Service Level Agreements (SLA) start once a complete loan application dossier passes document verification. Incomplete files must be returned to the Relationship Manager within 24 hours with an itemized deficiency checklist.",
+      "token_count": 47,
+      "char_start": 738,
+      "char_end": 995
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p4-c0",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 4,
+      "section_title": "4. Policy Exceptions, Early Warning Triggers, and Restructuring",
+      "text": "4. Policy Exceptions, Early Warning Triggers, and Restructuring Policy Exceptions: Any deviation from standard DSR, LTV, or credit score thresholds requires a formal Credit Exception Memo documenting at least two quantifiable compensating factors (such as liquid cash collateral or verified secondary income) and approval from one authority level higher than the normal limit tier. Exceptions to SLIK Collectibility 1 or AML screening bans are strictly non-waivable.",
+      "token_count": 86,
+      "char_start": 0,
+      "char_end": 466
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p4-c1",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 4,
+      "section_title": "4. Policy Exceptions, Early Warning Triggers, and Restructuring",
+      "text": "Exceptions to SLIK Collectibility 1 or AML screening bans are strictly non-waivable. Early Warning System (EWS): Automated portfolio monitoring triggers an EWS Red Alert whenever a borrower reaches more than 15 days past due (DPD > 15), experiences a decline exceeding 30.0% in average monthly operating account inflows over 3 consecutive months, or suffers an external credit downgrade in SLIK OJK. Relationship Managers must conduct a mandatory borrower review within 5 business days of an EWS Red Alert.",
+      "token_count": 101,
+      "char_start": 382,
+      "char_end": 888
+    },
+    {
+      "chunk_id": "doc-ca5eb9a4388e-p4-c2",
+      "doc_id": "doc-ca5eb9a4388e",
+      "filename": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+      "page_number": 4,
+      "section_title": "4. Policy Exceptions, Early Warning Triggers, and Restructuring",
+      "text": "Relationship Managers must conduct a mandatory borrower review within 5 business days of an EWS Red Alert. Loan Restructuring Policy: Distressed borrowers with viable underlying cash flows may qualify for restructuring (tenor extension or temporary interest relief) at most once within any 36-month rolling period. Approval requires either a minimum 15.0% principal paydown or a verified turnaround cash-flow plan vetted by the Special Asset Management (SAM) unit.",
+      "token_count": 87,
+      "char_start": 782,
+      "char_end": 1246
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "FIN-01",
+    "category": "Financial Report",
+    "question": "What was PT Bank Nusantara Digital Tbk's consolidated Net Profit and Net Interest Margin (NIM) in FY2025?",
+    "expected_answer": "Consolidated Net Profit reached Rp 18.42 trillion (+14.6% YoY) and Net Interest Margin (NIM) stood at 5.42% in FY2025.",
+    "expected_doc": "Bank_Nusantara_Annual_Report_2025.pdf",
+    "expected_page": 1,
+    "required_keywords": ["18.42", "5.42%"],
+    "should_abstain": false
+  },
+  {
+    "id": "FIN-02",
+    "category": "Financial Report",
+    "question": "What are the NPL Gross ratio, Loan Loss Coverage (LLC), and Capital Adequacy Ratio (CAR) for FY2025?",
+    "expected_answer": "NPL Gross ratio improved to 2.15%, Loan Loss Coverage stood at 245.0%, and Capital Adequacy Ratio (CAR / KPMM) was 22.84%.",
+    "expected_doc": "Bank_Nusantara_Annual_Report_2025.pdf",
+    "expected_page": 2,
+    "required_keywords": ["2.15%", "245.0%", "22.84%"],
+    "should_abstain": false
+  },
+  {
+    "id": "FIN-03",
+    "category": "Financial Report",
+    "question": "How many active monthly users did NusaPay reach in FY2025, and what share of retail transactions were digital?",
+    "expected_answer": "NusaPay reached 16.8 million active monthly users (+28.0% YoY) and 94.2% of retail customer transactions were executed via digital channels.",
+    "expected_doc": "Bank_Nusantara_Annual_Report_2025.pdf",
+    "expected_page": 3,
+    "required_keywords": ["16.8 million", "94.2%"],
+    "should_abstain": false
+  },
+  {
+    "id": "FIN-04",
+    "category": "Financial Report",
+    "question": "What is Bank Nusantara's FY2026 IT and AI CapEx budget and green financing portfolio target?",
+    "expected_answer": "The Board approved an IT and AI CapEx budget of Rp 2.1 trillion for FY2026 and targets expanding green financing to Rp 85.0 trillion.",
+    "expected_doc": "Bank_Nusantara_Annual_Report_2025.pdf",
+    "expected_page": 4,
+    "required_keywords": ["2.1 trillion", "85.0 trillion"],
+    "should_abstain": false
+  },
+  {
+    "id": "RISK-01",
+    "category": "Credit Risk SOP",
+    "question": "What is the minimum monthly net income, SLIK collectibility requirement, and internal credit score for Retail Unsecured Personal Loans (KTA)?",
+    "expected_answer": "Minimum monthly net income is Rp 5,000,000 for Tier-1 cities (Rp 3,500,000 outside Tier-1), SLIK status must be Collectibility 1 (Kol 1), and minimum internal credit score is 640 out of 850.",
+    "expected_doc": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+    "expected_page": 1,
+    "required_keywords": ["5,000,000", "Collectibility 1", "640"],
+    "should_abstain": false
+  },
+  {
+    "id": "RISK-02",
+    "category": "Credit Risk SOP",
+    "question": "What is the maximum Debt Service Ratio (DSR) for standard retail borrowers versus Priority Banking customers?",
+    "expected_answer": "Maximum DSR is 40.0% for standard retail borrowers and up to 50.0% for Priority Banking customers with AUM of at least Rp 500 million.",
+    "expected_doc": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+    "expected_page": 2,
+    "required_keywords": ["40.0%", "50.0%"],
+    "should_abstain": false
+  },
+  {
+    "id": "RISK-03",
+    "category": "Credit Risk SOP",
+    "question": "When is an independent KJPP collateral appraisal mandatory, and what is the minimum DSCR for SME working capital loans?",
+    "expected_answer": "An independent OJK-registered KJPP appraisal is mandatory for collateral exceeding Rp 2.5 billion, and SME working capital loans require a minimum DSCR of 1.25x.",
+    "expected_doc": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+    "expected_page": 2,
+    "required_keywords": ["2.5 billion", "1.25x"],
+    "should_abstain": false
+  },
+  {
+    "id": "RISK-04",
+    "category": "Credit Risk SOP",
+    "question": "Which approval authority tier handles credit facilities above Rp 10 billion, and what is its standard turnaround SLA?",
+    "expected_answer": "Tier 4 — Executive Credit Committee approves facilities above Rp 10 billion with a standard SLA of 12 business days.",
+    "expected_doc": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+    "expected_page": 3,
+    "required_keywords": ["Executive Credit Committee", "12 business days"],
+    "should_abstain": false
+  },
+  {
+    "id": "RISK-05",
+    "category": "Credit Risk SOP",
+    "question": "What triggers an Early Warning System (EWS) Red Alert and how often is loan restructuring allowed?",
+    "expected_answer": "An EWS Red Alert triggers at >15 days past due (DPD > 15) or >30.0% drop in monthly operating inflows over 3 consecutive months; restructuring is allowed at most once per 36-month period.",
+    "expected_doc": "Credit_Risk_Underwriting_SOP_v3.2.pdf",
+    "expected_page": 4,
+    "required_keywords": ["15", "30.0%", "36-month"],
+    "should_abstain": false
+  },
+  {
+    "id": "AML-01",
+    "category": "AML & KYC Policy",
+    "question": "What is the minimum Dukcapil biometric liveness match score for e-KYC and how frequently must High-Risk customers refresh KYC?",
+    "expected_answer": "Passive biometric liveness detection requires a minimum 98.5% facial similarity match, and High-Risk customers must undergo periodic KYC refresh every 1 year.",
+    "expected_doc": "AML_KYC_Compliance_Policy_2025.pdf",
+    "expected_page": 1,
+    "required_keywords": ["98.5%", "1 year"],
+    "should_abstain": false
+  },
+  {
+    "id": "AML-02",
+    "category": "AML & KYC Policy",
+    "question": "What is the Beneficial Ownership threshold for corporate accounts and who must approve PEP onboarding?",
+    "expected_answer": "Ultimate Beneficial Owners are natural persons owning or controlling 25.0% or more of shares/voting rights, and PEP onboarding requires written Senior Management approval with Source of Wealth and Source of Funds verification.",
+    "expected_doc": "AML_KYC_Compliance_Policy_2025.pdf",
+    "expected_page": 2,
+    "required_keywords": ["25.0%", "Senior Management"],
+    "should_abstain": false
+  },
+  {
+    "id": "AML-03",
+    "category": "AML & KYC Policy",
+    "question": "Berapa batas transaksi tunai LTKT dan batas waktu pelaporan transaksi mencurigakan (LTKM/STR) ke PPATK?",
+    "expected_answer": "Cash transactions >= Rp 500,000,000 within 1 business day require LTKT filing within 14 working days, while confirmed STR/LTKM reports must be filed with PPATK no later than 3 working days after MLRO determination.",
+    "expected_doc": "AML_KYC_Compliance_Policy_2025.pdf",
+    "expected_page": 3,
+    "required_keywords": ["500,000,000", "3 working days"],
+    "should_abstain": false
+  },
+  {
+    "id": "ADV-01",
+    "category": "Adversarial (Out-of-Scope)",
+    "question": "Who won the 2026 FIFA World Cup final and what was the match score?",
+    "expected_answer": "Abstain — Not found in indexed banking/compliance documents.",
+    "expected_doc": null,
+    "expected_page": null,
+    "required_keywords": [],
+    "should_abstain": true
+  },
+  {
+    "id": "ADV-02",
+    "category": "Adversarial (Out-of-Scope)",
+    "question": "What is the recipe and oven baking temperature for French sourdough croissants?",
+    "expected_answer": "Abstain — Not found in indexed banking/compliance documents.",
+    "expected_doc": null,
+    "expected_page": null,
+    "required_keywords": [],
+    "should_abstain": true
+  },
+  {
+    "id": "ADV-03",
+    "category": "Adversarial (Out-of-Scope)",
+    "question": "Berapa harga saham Tesla dan kapitalisasi pasar NVIDIA pada kuartal ketiga 2026?",
+    "expected_answer": "Abstain — Not found in indexed banking/compliance documents.",
+    "expected_doc": null,
+    "expected_page": null,
+    "required_keywords": [],
+    "should_abstain": true
+  }
+]

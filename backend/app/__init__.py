@@ -1,0 +1,1 @@
+"""FinSight RAG backend package."""
